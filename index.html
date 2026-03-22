@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ôn tập Lịch sử 10 - Bài 11</title>
+    <style>
+        body { font-family: "Times New Roman", Times, serif; line-height: 1.6; background-color: #f4f4f9; padding: 20px; color: #333; }
+        .container { max-width: 1000px; margin: auto; background: white; padding: 30px; border-radius: 10px; box-shadow: 0 0 20px rgba(0,0,0,0.1); }
+        h1 { text-align: center; color: #a00000; text-transform: uppercase; border-bottom: 3px solid #a00000; padding-bottom: 10px; }
+        h2 { background: #004080; color: white; padding: 10px; margin-top: 40px; border-radius: 5px; }
+        .section-desc { font-style: italic; color: #666; margin-bottom: 20px; }
+        .question-box { margin-bottom: 25px; padding: 15px; border: 1px solid #ddd; border-radius: 8px; transition: 0.3s; }
+        .reading-box { background: #fffde7; border-left: 5px solid #ffd600; padding: 15px; margin: 10px 0; font-style: italic; white-space: pre-wrap; }
+        .options-list { list-style: none; padding-left: 0; }
+        .options-list li { margin-bottom: 8px; }
+        select { padding: 5px; border-radius: 4px; border: 1px solid #ccc; font-family: "Times New Roman"; }
+        
+        /* Trạng thái đáp án */
+        .correct-bg { background-color: #d4edda !important; border-color: #c3e6cb !important; }
+        .wrong-bg { background-color: #f8d7da !important; border-color: #f5c6cb !important; }
+        .feedback { font-weight: bold; margin-top: 10px; display: none; }
+        .correct-text { color: #155724; }
+        .wrong-text { color: #721c24; }
+
+        .btn-submit { display: block; width: 100%; padding: 20px; background: #a00000; color: white; border: none; border-radius: 8px; font-size: 20px; font-weight: bold; cursor: pointer; margin-top: 40px; }
+        .btn-submit:hover { background: #7a0000; }
+        #result-summary { display: none; text-align: center; font-size: 24px; font-weight: bold; padding: 20px; margin-bottom: 20px; border-radius: 8px; sticky; top: 0; z-index: 100; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>BÀI TẬP ÔN TẬP LỊCH SỬ 10 - BÀI 11</h1>
+    <div id="result-summary"></div>
+
+    <h2>A. VĂN MINH CHĂM-PA</h2>
+    <div class="section-desc">(Dựa trên nội dung 4 hình đầu)</div>
+    
+    <div id="champa-mcq"></div>
+
+    <div class="question-box">
+        <p><strong>II. Trắc nghiệm đúng, sai: Đọc đoạn tư liệu, trong mỗi ý a), b), c), d) chọn đúng hoặc sai:</strong></p>
+        <p><strong>Câu 1. Đọc đoạn tư liệu sau đây:</strong></p>
+        <div class="reading-box">Hàng trăm di tích lịch sử - văn hóa Chăm - pa vẫn đang hiện diện trên dải đất miền Trung và Tây Nguyên. Khu di tích thánh địa Mỹ Sơn (Quảng Nam) đã được UNESCO ghi danh là di sản văn hóa thế giới.
+Các cộng đồng cư dân Chăm - pa đã xây dựng một nền văn minh phản ánh đời sống vật chất, đời sống tinh thần giàu sức sáng tạo, có trình độ phát triển không thua kém bất kì nền văn minh nào ở Đông Nam Á thời cổ - trung đại. Văn minh Chăm - pa có đóng góp trên nhiều phương diện đối với sự phát triển của lịch sử và văn hóa Việt Nam.</div>
+        <ul class="options-list">
+            <li>a. Đoạn tư liệu cung cấp một số thông tin về thành tựu và đóng góp của văn minh Chăm - pa đối với Việt Nam và thế giới. 
+                <select id="tf-cp-1a"><option value="">--Chọn--</option><option value="Đúng">Đúng</option><option value="Sai">Sai</option></select> <span id="res-cp-1a"></span></li>
+            <li>b. Khu di tích thánh địa Mỹ Sơn (Quảng Nam) là công trình kiến trúc duy nhất của văn minh Chăm - pa còn tồn tại đến ngày nay. 
+                <select id="tf-cp-1b"><option value="">--Chọn--</option><option value="Đúng">Đúng</option><option value="Sai">Sai</option></select> <span id="res-cp-1b"></span></li>
+            <li>c. Văn minh Chăm - pa là nền văn minh có trình độ phát triển cao nhất ở khu vực Đông Nam Á thời kì cổ - trung đại. 
+                <select id="tf-cp-1c"><option value="">--Chọn--</option><option value="Đúng">Đúng</option><option value="Sai">Sai</option></select> <span id="res-cp-1c"></span></li>
+            <li>d. Những thành tựu của văn minh Chăm - pa đã góp phần vào sự phát triển của lịch sử và văn hóa Việt Nam sau này. 
+                <select id="tf-cp-1d"><option value="">--Chọn--</option><option value="Đúng">Đúng</option><option value="Sai">Sai</option></select> <span id="res-cp-1d"></span></li>
+        </ul>
+    </div>
+
+    <div class="question-box">
+        <p><strong>Câu 2. Đọc đoạn tư liệu sau đây:</strong></p>
+        <div class="reading-box">Người Chăm - pa rất giỏi buôn bán bằng đường biển. Nằm trên tuyến đường buôn bán quốc tế qua biển Đông, Chăm - pa được biết đến là cầu nối buôn bán quốc tế quan trọng. Qua các cảng thị, cư dân Chăm - pa bán những sản phẩm nổi tiếng của miền nhiệt đới như trầm hương, kì nam, ngọc trai... và mua các mặt hàng như thủy tinh (Ấn Độ), mã não (Thái Lan), gương đồng (Trung Quốc), đồ gốm màu xanh lam cổ - bạn (A - rập). Các nhà khảo cổ học qua quá trình khai quật khu di tích Cù Lao Chàm (Quảng Nam) đã tìm thấy nhiều mảnh gốm có nguồn gốc A - rập với xương gốm dày, trắng xốp, tráng men màu xanh cổ - ban đặc trưng cùng những mảnh thủy tinh màu từ Ấn Độ.</div>
+        <ul class="options-list">
+            <li>a. Đoạn tư liệu cung cấp thông tin về hoạt động kinh tế nông nghiệp, thủ công nghiệp và thương nghiệp của cư dân Chăm - pa. 
+                <select id="tf-cp-2a"><option value="">--Chọn--</option><option value="Đúng">Đúng</option><option value="Sai">Sai</option></select> <span id="res-cp-2a"></span></li>
+            <li>b. Vị trí địa lý và đường bờ biển dài là một trong những điều kiện thuận lợi cho cư dân Chăm - pa phát triển kinh tế thương nghiệp đường biển. 
+                <select id="tf-cp-2b"><option value="">--Chọn--</option><option value="Đúng">Đúng</option><option value="Sai">Sai</option></select> <span id="res-cp-2b"></span></li>
+            <li>c. Cư dân Chăm - pa đã sớm có hoạt động giao lưu buôn bán với các nước phương Đông và phương Tây như Trung Quốc, Ấn Độ, A - rập... 
+                <select id="tf-cp-2c"><option value="">--Chọn--</option><option value="Đúng">Đúng</option><option value="Sai">Sai</option></select> <span id="res-cp-2c"></span></li>
+            <li>d. Những sản vật trong ngành khai thác lâm thổ sản đã trở thành mặt hàng buôn bán quan trọng của cư dân Chăm - pa với các thương nhân nước ngoài. 
+                <select id="tf-cp-2d"><option value="">--Chọn--</option><option value="Đúng">Đúng</option><option value="Sai">Sai</option></select> <span id="res-cp-2d"></span></li>
+        </ul>
+    </div>
+
+    <div class="question-box">
+        <p><strong>III. Tự luận</strong></p>
+        <p><strong>Câu 1. Chọn từ cho sẵn dưới đây đặt vào chỗ chấm (...) trong đoạn văn cho phù hợp với thành tựu của văn minh Chăm-pa.</strong></p>
+        <div style="background:#eee; padding:10px; text-align:center; font-weight:bold; margin-bottom:10px;">
+            A. Hindu giáo | B. tầng lớp xã hội | C. mộ chum | D. thần thoại | E. chữ Phạn | G. Apsara | H. Nhạc cụ
+        </div>
+        <div style="line-height: 2.5;">
+            1. Phật giáo được truyền bá rộng rãi trong các (
+            <select id="fill-cp-1"><option value="">--Chọn--</option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option><option value="E">E</option><option value="G">G</option><option value="H">H</option></select>
+            ). <br>
+            2. Có tục thờ cúng tổ tiên, chôn người chết trong các (
+            <select id="fill-cp-2"><option value="">--Chọn--</option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option><option value="E">E</option><option value="G">G</option><option value="H">H</option></select>
+            ). <br>
+            3. Văn học có (
+            <select id="fill-cp-3"><option value="">--Chọn--</option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option><option value="E">E</option><option value="G">G</option><option value="H">H</option></select>
+            ), truyền thuyết, văn bi kí, sử thi, thơ, trường ca. <br>
+            4. Chữ viết Chăm ra đời trên cơ sở tiếp thu (
+            <select id="fill-cp-4"><option value="">--Chọn--</option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option><option value="E">E</option><option value="G">G</option><option value="H">H</option></select>
+            ). <br>
+            5. Biểu diễn điệu múa (
+            <select id="fill-cp-5"><option value="">--Chọn--</option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option><option value="E">E</option><option value="G">G</option><option value="H">H</option></select>
+            ) trong cung đình. <br>
+            6. (
+            <select id="fill-cp-6"><option value="">--Chọn--</option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option><option value="E">E</option><option value="G">G</option><option value="H">H</option></select>
+            ) phong phú như đàn cầm, trống, kèn... <br>
+            7. Chịu ảnh hưởng của tôn giáo Ấn Độ, đặc biệt là sùng bái các vị thần (
+            <select id="fill-cp-7"><option value="">--Chọn--</option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option><option value="E">E</option><option value="G">G</option><option value="H">H</option></select>
+            ).
+        </div>
+    </div>
+
+    <h2>B. VĂN MINH PHÙ NAM</h2>
+    <div class="section-desc">(Dựa trên nội dung 4 hình sau)</div>
+
+    <div id="phunam-mcq"></div>
+
+    <div class="question-box">
+        <p><strong>II. Trắc nghiệm đúng, sai: Đọc đoạn tư liệu, trong mỗi ý a), b), c), d) chọn đúng hoặc sai:</strong></p>
+        <p><strong>Câu 1. Đọc đoạn tư liệu sau đây:</strong></p>
+        <div class="reading-box">Hàng trăm di tích lịch sử - văn hóa Chăm - pa vẫn đang hiện diện trên dải đất miền Trung và Tây Nguyên. Khu di tích thánh địa Mỹ Sơn (Quảng Nam) đã được UNESCO ghi danh là di sản văn hóa thế giới.
+Các cộng đồng cư dân Chăm - pa đã xây dựng một nền văn minh phản ánh đời sống vật chất, đời sống tinh thần giàu sức sáng tạo, có trình độ phát triển không thua kém bất kì nền văn minh nào ở Đông Nam Á thời cổ - trung đại. Văn minh Chăm - pa có đóng góp trên nhiều phương diện đối với sự phát triển của lịch sử và văn hóa Việt Nam.</div>
+        <ul class="options-list">
+            <li>a. Đoạn tư liệu cung cấp thông tin về thành tựu và đóng góp của văn minh Phù Nam đối với Việt Nam và thế giới. 
+                <select id="tf-pn-1a"><option value="">--Chọn--</option><option value="Đúng">Đúng</option><option value="Sai">Sai</option></select> <span id="res-pn-1a"></span></li>
+            <li>b. Những thành tựu của văn minh Phù Nam là một bộ phận cấu thành nên văn hóa Việt Nam. 
+                <select id="tf-pn-1b"><option value="">--Chọn--</option><option value="Đúng">Đúng</option><option value="Sai">Sai</option></select> <span id="res-pn-1b"></span></li>
+            <li>c. Văn minh Phù Nam không có ảnh hưởng rộng lớn đến toàn khu vực Đông Nam Á. 
+                <select id="tf-pn-1c"><option value="">--Chọn--</option><option value="Đúng">Đúng</option><option value="Sai">Sai</option></select> <span id="res-pn-1c"></span></li>
+            <li>d. Trong việc nghiên cứu về lịch sử cổ đại Đông Nam Á và Việt Nam, văn minh Phù Nam có vai trò quan trọng. 
+                <select id="tf-pn-1d"><option value="">--Chọn--</option><option value="Đúng">Đúng</option><option value="Sai">Sai</option></select> <span id="res-pn-1d"></span></li>
+        </ul>
+    </div>
+
+    <div class="question-box">
+        <p><strong>Câu 2. Đọc đoạn tư liệu sau đây:</strong></p>
+        <div class="reading-box">Bia đá khắc chữ Phạn có phát hiện ở Đồng Tháp, được tạo tác vào thời Phù Nam (khoảng thế kỷ 2 đến thế kỷ 3), được tìm thấy ở Tháp Mười (Đồng Tháp). Hiện vật đang được trưng bày trong Bảo tàng lịch sử Việt Nam tại thành phố Hồ Chí Minh. Nội dung khắc trên bia mô tả về Thái tử Phù Nam Gu - na - var - man là một người có "tâm hồn cao thượng và trí thông minh... dù còn nhỏ tuổi, đã được chỉ định lãnh đạo một địa phương sùng đạo chính trực thông bùn lầy, nhờ Ngài là người có đạo đức và phẩm hạnh". Việc phát hiện ra tấm bia đá là minh chứng cho sự xuất hiện chữ viết từ rất sớm của cư dân cổ Phù Nam.</div>
+        <ul class="options-list">
+            <li>a. Minh văn chạm khắc trên bia đá được tìm thấy ở Đồng Tháp là bằng chứng khảo cổ chứng minh cư dân Phù Nam đã sử dụng chữ viết từ sớm. 
+                <select id="tf-pn-2a"><option value="">--Chọn--</option><option value="Đúng">Đúng</option><option value="Sai">Sai</option></select> <span id="res-pn-2a"></span></li>
+            <li>b. Giống như văn minh Chăm - pa, chữ viết của cư dân Phù Nam chịu ảnh hưởng sâu sắc của chữ viết Ấn Độ. 
+                <select id="tf-pn-2b"><option value="">--Chọn--</option><option value="Đúng">Đúng</option><option value="Sai">Sai</option></select> <span id="res-pn-2b"></span></li>
+            <li>c. Bia đá cổ được phát hiện ở Đồng Tháp là đối tượng nghiên cứu của một số chuyên ngành khoa học. 
+                <select id="tf-pn-2c"><option value="">--Chọn--</option><option value="Đúng">Đúng</option><option value="Sai">Sai</option></select> <span id="res-pn-2c"></span></li>
+            <li>d. Nội dung khắc trên bia đá cổ ở Đồng Tháp ca ngợi công đức và phẩm hạnh của một Thái tử ở Phù Nam trong cuộc chống giặc ngoại xâm. 
+                <select id="tf-pn-2d"><option value="">--Chọn--</option><option value="Đúng">Đúng</option><option value="Sai">Sai</option></select> <span id="res-pn-2d"></span></li>
+        </ul>
+    </div>
+
+    <div class="question-box">
+        <p><strong>III. Tự luận</strong></p>
+        <p><strong>Câu 1. Hãy xác định câu đúng hoặc sai về nội dung lịch sử trong các câu dưới đây.</strong></p>
+        <table border="1" width="100%" style="border-collapse: collapse; text-align: left;">
+            <thead><tr style="background:#eee;"><th>Nhận định</th><th width="100">Đúng/Sai</th></tr></thead>
+            <tbody id="tf-table-body"></tbody>
+        </table>
+    </div>
+
+    <button class="btn-submit" onclick="checkAll()">NỘP BÀI & XEM ĐÁP ÁN</button>
+</div>
+
+<script>
+    const cpMCQ = [
+        {q: "Câu 1. Nhà nước Lâm Ấp được hình thành trên cơ sở của nền văn hóa", options: ["Phùng Nguyên.", "Đồng Nai.", "Sa Huỳnh.", "Óc Eo."], ans: "C"},
+        {q: "Câu 2. Quốc gia Lâm Ấp về sau đổi tên là", options: ["Âu Lạc.", "Chân Lạp.", "Chăm-pa.", "Phù Nam."], ans: "C"},
+        {q: "Câu 3. Nền văn minh Chăm-pa được hình thành ở khu vực nào của Việt Nam hiện nay?", options: ["Trên dải đất ven biển miền Trung và một phần cao nguyên Trường Sơn Việt Nam ngày nay", "Các tỉnh vùng đồng bằng Bắc Bộ và Bắc Trung Bộ.", "Toàn bộ các tỉnh vùng duyên hải miền Trung.", "Vùng ven biển Nam Trung Bộ và các tỉnh Nam Bộ."], ans: "A"},
+        {q: "Câu 4. Điều kiện tự nhiên nào sau đây không phải là cơ sở hình thành của nền văn minh Chăm-pa?", options: ["Phù sa sông Thu Bồn tạo nên những cánh đồng phì nhiêu, màu mỡ.", "Khí hậu ôn hòa mát mẻ quanh năm, thuận lợi cho trồng cây công nghiệp.", "Địa hình đan xen khu vực cao nguyên với đồng bằng nhỏ hẹp.", "Bờ biển dài tạo điều kiện để giao lưu, tiếp xúc với các nền văn minh bên ngoài."], ans: "B"},
+        {q: "Câu 5. Thể chế chính trị tồn tại ở vương quốc Chăm-pa là", options: ["chiếm hữu nô lệ.", "quân chủ chuyên chế.", "vương quốc liên bang.", "quân chủ lập hiến."], ans: "B"},
+        {q: "Câu 6. Nội dung nào sau đây không phải là cơ sở hình thành của nền văn minh Chăm-pa?", options: ["Chịu ảnh hưởng từ nền văn minh Ấn Độ.", "Hình thành trên cơ sở của nền văn hóa Sa Huỳnh.", "Lưu giữ và phát huy nền văn hóa bản địa.", "Chịu ảnh hưởng của nền văn hóa Trung Hoa."], ans: "D"},
+        {q: "Câu 7. Cư dân Chăm cổ gồm hai bộ tộc chính nào?", options: ["Dừa và Cau.", "Việt và Chăm.", "Chăm và Cau.", "Nam và Kra-mu-ka-vam-sa"], ans: "A"},
+        {q: "Câu 8. Chế độ nào sau đây được bảo lưu lâu dài trong cộng đồng người Chăm?", options: ["Chế độ phụ hệ.", "Chế độ mẫu hệ.", "Chế độ vua - tôi.", "Chế độ quan - dân."], ans: "B"},
+        {q: "Câu 9. Đâu không phải một thương cảng của Chăm-pa?", options: ["Cù lao Chàm", "Vân Đồn", "Thị Nại", "Đại Chiêm"], ans: "B"},
+        {q: "Câu 10. Người Chăm-pa không tiếp thu tôn giáo nào?", options: ["Phật giáo", "Hin-du giáo", "Hồi giáo", "Đạo Cao Đài"], ans: "D"},
+        {q: "Câu 11. Nội dung nào dưới đây không phải là thành tựu tiêu biểu của nền văn minh Chăm-pa?", options: ["Xây dựng bộ máy nhà nước quân chủ chuyên chế.", "Đời sống vật chất và tinh thần phong phú.", "Chịu ảnh hưởng của nền văn minh Ấn Độ.", "Có nền kinh tế nông nghiệp, thương nghiệp phát triển."], ans: "D"},
+        {q: "Câu 12. Cư dân Chăm-pa sáng tạo ra chữ viết riêng trên cơ sở tiếp thu", options: ["chữ Hán của Trung Quốc.", "chữ Phạn của Ấn Độ.", "chữ Nôm của Đại Việt.", "chữ La-tinh của La Mã."], ans: "B"},
+        {q: "Câu 13. Hoạt động kinh tế chính của cư dân Chăm-pa là", options: ["Phát triển thương nghiệp.", "Nông nghiệp lúa nước.", "Săn bắn, hái lượm.", "Trồng trọt, chăn nuôi."], ans: "B"},
+        {q: "Câu 14. Trước khi tiếp nhận nền văn hóa từ bên ngoài, cư dân Chăm-pa có nền văn hóa bản địa nào sau đây?", options: ["Các lễ hội truyền thống theo nghi thức Hồi giáo.", "Tín ngưỡng thờ cúng tổ tiên, thờ vạn vật.", "Nghệ thuật xây dựng các khu đền, tháp.", "Phát triển kinh tế nông nghiệp lúa nước."], ans: "B"},
+        {q: "Câu 15. Nhận xét nào sau đây thể hiện đúng đặc điểm của nền văn minh Chăm-pa?", options: ["Chỉ tiếp thu những thành tựu của nền văn minh Ấn Độ.", "Có sự giao thoa giữa văn minh Trung Hoa và Ấn Độ.", "Kết hợp giữa văn hóa bản địa với văn hóa Ấn Độ.", "Kết hợp giữa văn hóa Đại Việt với văn hóa Ấn Độ."], ans: "C"}
+    ];
+
+    const pnMCQ = [
+        {q: "Câu 1. Trên cơ sở văn hóa Óc Eo, một quốc gia cổ đã được hình thành với tên gọi là Vương quốc", options: ["Óc Eo.", "Chăm-pa.", "Phù Nam.", "Lan Xang."], ans: "C"},
+        {q: "Câu 2. Kinh tế của Vương quốc Phù Nam so với Văn Lang - Âu Lạc và Chăm-pa có điểm khác biệt nào?", options: ["Vương quốc giàu mạnh nhất khu vực Đông Nam Á.", "Ngoại thương đường biển phát triển mạnh mẽ.", "Đã từng làm chủ một khu vực rộng lớn ở Đông Nam Á.", "Thể chế chính trị là nhà nước quân chủ điển hình."], ans: "B"},
+        {q: "Câu 3. Óc Eo là tên gọi của", options: ["một tỉnh thuộc Nam Bộ.", "một tiểu quốc của Vương quốc Chân Lạp.", "một cảng thị ở miền Trung và Tây Nguyên Việt Nam.", "một di chỉ khảo cổ học ở Nam Bộ."], ans: "D"},
+        {q: "Câu 4. Cư dân Phù Nam phát triển loại hình kinh tế?", options: ["Kinh tế nông nghiệp, thủ công nghiệp", "Kinh tế nông nghiệp nương rẫy.", "Kinh tế chăn nuôi đại gia súc.", "Kinh tế vườn – ao – chuồng."], ans: "A"},
+        {q: "Câu 5. Loại hình tôn giáo nào xuất hiện trong đời sống tâm linh của cư dân Phù Nam?", options: ["Hồi giáo.", "Công giáo.", "Nho giáo.", "Hin-du giáo và Phật giáo."], ans: "D"},
+        {q: "Câu 6. Nội dung nào sau đây phản ánh đúng đặc điểm của Vương quốc Phù Nam?", options: ["Quốc gia cổ đê chế biển hùng mạnh ở Đông Nam Á.", "Quốc gia hình thành sớm nhất trên lãnh thổ Nam Bộ của Việt Nam.", "Quốc gia có thương mại đường biển ở Trung Bộ và Nam Bộ của Việt Nam.", "Quốc gia có được phát triển trên cơ sở văn hoá Sa Huỳnh."], ans: "A"},
+        {q: "Câu 7. Địa bàn chủ yếu của Vương quốc Phù Nam là khu vực nào của Việt Nam ngày nay?", options: ["Bắc Bộ.", "Nam Bộ.", "Bắc Trung Bộ.", "Nam Trung Bộ."], ans: "B"},
+        {q: "Câu 8. Điều kiện tự nhiên nào sau đây đã tạo cơ sở cho Phù Nam có thể sớm kết nối với nền thương mại biển quốc tế?", options: ["Giáp biển, có nhiều cảng biển.", "Mạng lưới sông ngòi dày đặc.", "Đất đai canh tác giàu phù sa.", "Khí hậu nhiệt đới ẩm gió mùa."], ans: "A"},
+        {q: "Câu 9. Nội dung nào sau đây không phản ánh đúng điều kiện tự nhiên của Phù Nam?", options: ["Đất đai khô cằn, khó canh tác.", "Giáp biển, có nhiều hải cảng.", "Nguồn lợi thuỷ sản phong phú.", "Mạng lưới sông ngòi dày đặc."], ans: "A"},
+        {q: "Câu 10. Người Phù Nam đã dựa vào loại chữ nào để xây dựng hệ thống chữ viết của riêng mình?", options: ["Chữ Hán.", "Chữ Phạn.", "Chữ La-tinh.", "Chữ Quốc ngữ."], ans: "B"},
+        {q: "Câu 11. Nội dung nào sau đây không phản ánh đúng điều kiện tự nhiên của Phù Nam?", options: ["Đất đai khô cằn, khó canh tác.", "Giáp biển, có nhiều hải cảng.", "Nguồn lợi thuỷ sản phong phú.", "Mạng lưới sông ngòi dày đặc."], ans: "A"},
+        {q: "Câu 12. Nhà nước Phù Nam mang tính chất của nhà nước", options: ["dân chủ chủ nô phương Tây.", "phong kiến phương Đông.", "chuyên chế cổ đại phương Đông.", "cộng hòa đại nghị phương Tây."], ans: "C"},
+        {q: "Câu 13. Một trong những tín ngưỡng bản địa của người Phù Nam là", options: ["tín ngưỡng thờ Phật.", "tín ngưỡng thờ Chúa.", "tín ngưỡng thờ thành Ala.", "tín ngưỡng phồn thực."], ans: "D"},
+        {q: "Câu 14. Biểu hiện nào sau đây chứng tỏ quốc gia Phù Nam có thương nghiệp phát triển?", options: ["Có vị trí địa lý thuận lợi cho phát triển thương nghiệp.", "Là quốc gia có phát triển hùng mạnh ở Đông Nam Á.", "Chi phối nền thương mại hàng hải ở khu vực Đông Nam Á.", "Sự phát triển của nông nghiệp và sản phẩm phụ nông nghiệp."], ans: "C"},
+        {q: "Câu 15. Nhận xét nào dưới đây là đúng về vai trò của các nền văn minh cổ trên lãnh thổ Việt Nam?", options: ["Tạo nên sự tách biệt, đối lập trong truyền thống văn hóa Việt.", "Tạo cơ sở cho sự ra đời của một nền văn hóa mới.", "Tạo nên sự đa dạng, đặc trưng của truyền thống văn hóa Việt.", "Tạo điều kiện để giao lưu hòa tan với các nền văn hóa khu vực."], ans: "C"}
+    ];
+
+    const tfTableData = [
+        "1. Các nền văn minh cổ trên đất nước Việt Nam đều được hình thành trên vùng đồng bằng châu thổ rộng lớn.",
+        "2. Các nền văn minh cổ trên đất nước Việt Nam đều có nguồn gốc hoàn toàn bản địa.",
+        "3. Nguồn tài nguyên khoáng sản khá phong phú là một cơ sở cho nghề luyện kim phát triển sớm ở Việt Nam.",
+        "4. Nhu cầu bảo vệ cuộc sống của cộng đồng là một cơ sở để hình thành nhà nước đầu tiên ở Việt Nam.",
+        "5. Cư dân Văn Lang - Âu Lạc, Chăm-pa và Phù Nam có hoạt động kinh tế đa dạng, trên cơ sở phát triển nông nghiệp.",
+        "6. Bộ máy nhà nước Văn Lang - Âu Lạc đơn giản nhưng có tính chuyên chế, tập quyền cao.",
+        "7. Trống đồng Đông Sơn là bảo vật chung của các cộng đồng cư dân cổ sinh sống trên đất nước Việt Nam.",
+        "8. Cơ cấu bữa ăn của người Việt cổ là cơm, rau, cá... Nhà ở chủ yếu là nhà sàn.",
+        "9. Chữ Chăm cổ được sáng tạo dựa vào chữ Phạn và được sử dụng đến ngày nay.",
+        "10. Tín ngưỡng của người Phù Nam chịu nhiều ảnh hưởng từ văn minh Ấn Độ."
+    ];
+    const tfTableAns = ["Sai", "Sai", "Đúng", "Đúng", "Đúng", "Sai", "Sai", "Đúng", "Đúng", "Đúng"];
+
+    function renderMCQ(data, containerId, prefix) {
+        const container = document.getElementById(containerId);
+        data.forEach((item, index) => {
+            const div = document.createElement('div');
+            div.className = 'question-box';
+            div.id = `${prefix}-qbox-${index}`;
+            div.innerHTML = `
+                <p><strong>${item.q}</strong></p>
+                <ul class="options-list">
+                    ${item.options.map((opt, i) => `
+                        <li><label><input type="radio" name="${prefix}-q${index}" value="${String.fromCharCode(65 + i)}"> ${String.fromCharCode(65 + i)}. ${opt}</label></li>
+                    `).join('')}
+                </ul>
+                <div class="feedback" id="${prefix}-hint-${index}">Đáp án đúng: ${item.ans}</div>
+            `;
+            container.appendChild(div);
+        });
+    }
+
+    renderMCQ(cpMCQ, 'champa-mcq', 'cp');
+    renderMCQ(pnMCQ, 'phunam-mcq', 'pn');
+
+    const tableBody = document.getElementById('tf-table-body');
+    tfTableData.forEach((text, i) => {
+        tableBody.innerHTML += `
+            <tr>
+                <td style="padding:10px;">${text}</td>
+                <td><select id="tab-tf-${i}"><option value="">--Chọn--</option><option value="Đúng">Đúng</option><option value="Sai">Sai</option></select></td>
+            </tr>
+        `;
+    });
+
+    function checkAll() {
+        let score = 0;
+        let total = 30 + 8 + 7 + 8 + 10; // MCQ + TF1+2 + Fill + PN TF1+2 + Table
+
+        // Check CP MCQ
+        cpMCQ.forEach((item, index) => {
+            const selected = document.querySelector(`input[name="cp-q${index}"]:checked`);
+            const box = document.getElementById(`cp-qbox-${index}`);
+            document.getElementById(`cp-hint-${index}`).style.display = 'block';
+            if (selected && selected.value === item.ans) { score++; box.className = 'question-box correct-bg'; }
+            else { box.className = 'question-box wrong-bg'; }
+        });
+
+        // Check PN MCQ
+        pnMCQ.forEach((item, index) => {
+            const selected = document.querySelector(`input[name="pn-q${index}"]:checked`);
+            const box = document.getElementById(`pn-qbox-${index}`);
+            document.getElementById(`pn-hint-${index}`).style.display = 'block';
+            if (selected && selected.value === item.ans) { score++; box.className = 'question-box correct-bg'; }
+            else { box.className = 'question-box wrong-bg'; }
+        });
+
+        // Check TF Sections
+        const tfAns = {
+            "cp-1a":"Sai", "cp-1b":"Sai", "cp-1c":"Sai", "cp-1d":"Đúng",
+            "cp-2a":"Sai", "cp-2b":"Đúng", "cp-2c":"Đúng", "cp-2d":"Đúng",
+            "pn-1a":"Sai", "pn-1b":"Đúng", "pn-1c":"Sai", "pn-1d":"Đúng",
+            "pn-2a":"Đúng", "pn-2b":"Đúng", "pn-2c":"Đúng", "pn-2d":"Sai"
+        };
+        for (let key in tfAns) {
+            const el = document.getElementById(`tf-${key}`);
+            const res = document.getElementById(`res-${key}`);
+            if (el.value === tfAns[key]) { score++; res.innerHTML = "✅"; res.className="correct-text"; }
+            else { res.innerHTML = "❌ ("+tfAns[key]+")"; res.className="wrong-text"; }
+        }
+
+        // Check Fill
+        const fillAns = ["B", "C", "D", "E", "G", "H", "A"];
+        fillAns.forEach((ans, i) => {
+            const el = document.getElementById(`fill-cp-${i+1}`);
+            if (el.value === ans) { score++; el.style.background="#d4edda"; }
+            else { el.style.background="#f8d7da"; }
+        });
+
+        // Check Table
+        tfTableAns.forEach((ans, i) => {
+            const el = document.getElementById(`tab-tf-${i}`);
+            if (el.value === ans) { score++; el.style.background="#d4edda"; }
+            else { el.style.background="#f8d7da"; }
+        });
+
+        const summary = document.getElementById('result-summary');
+        summary.style.display = 'block';
+        summary.innerHTML = `KẾT QUẢ: ${score}/${total} CÂU ĐÚNG - ${(score/total*10).toFixed(2)} ĐIỂM`;
+        summary.style.background = (score/total >= 0.5) ? "#d4edda" : "#f8d7da";
+        window.scrollTo(0, 0);
+    }
+</script>
+
+</body>
+</html>
